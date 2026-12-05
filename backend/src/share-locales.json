@@ -1,0 +1,56 @@
+{
+  "bal": {
+    "brand": "دکّان ءِ حساب",
+    "balance": "بازماندگ",
+    "credit_given": "پار داتگ",
+    "payment_received": "زر پدا دست کپت"
+  },
+  "brh": {
+    "brand": "دکان نا حساب",
+    "balance": "باقی حساب",
+    "credit_given": "ادھار دِنگ",
+    "payment_received": "پیسہ واپس اٹ"
+  },
+  "en": {
+    "brand": "Dukaan Khata",
+    "balance": "Balance",
+    "credit_given": "Credit given",
+    "payment_received": "Payment received"
+  },
+  "pa": {
+    "brand": "دکان کھاتا",
+    "balance": "بقایا",
+    "credit_given": "ادھار دِتّا",
+    "payment_received": "پیسے واپس ملے"
+  },
+  "ps": {
+    "brand": "د دوکان حساب",
+    "balance": "پاتې حساب",
+    "credit_given": "پور ورکړل شو",
+    "payment_received": "پیسې ترلاسه شوې"
+  },
+  "roman-ur": {
+    "brand": "Dukaan Khata",
+    "balance": "Baqaya",
+    "credit_given": "Udhaar diya",
+    "payment_received": "Wapas mile"
+  },
+  "sd": {
+    "brand": "دڪان کاتو",
+    "balance": "باقي",
+    "credit_given": "اوڌر ڏني",
+    "payment_received": "پئسا واپس مليا"
+  },
+  "skr": {
+    "brand": "ہٹ دا کھاتہ",
+    "balance": "بقایا",
+    "credit_given": "ادھار ݙِتّا",
+    "payment_received": "پیسے ول ملے"
+  },
+  "ur": {
+    "brand": "دکان کھاتہ",
+    "balance": "بقایا",
+    "credit_given": "ادھار دیا",
+    "payment_received": "واپس ملے"
+  }
+}

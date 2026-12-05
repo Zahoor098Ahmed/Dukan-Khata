@@ -1,0 +1,25 @@
+{
+  "name": "dukaan-khata-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/start-local.js",
+    "seed": "node src/seed.js",
+    "test": "node --test --test-isolation=none"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.0.0",
+    "zod": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
